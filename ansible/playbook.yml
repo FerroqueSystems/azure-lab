@@ -1,0 +1,27 @@
+---
+ - name: Configure Citrix hosts
+   hosts: citrix
+   gather_facts: no
+   vars:
+     citrix_installer_url: "https://example.com/Citrix/installer.zip"
+
+   tasks:
+     - name: Ensure remote folder exists
+       ansible.windows.win_file:
+         path: C:\\install
+         state: directory
+
+     - name: Download Citrix installers (placeholder)
+       ansible.windows.win_get_url:
+         url: "{{ citrix_installer_url }}"
+         dest: C:\\install\\installer.zip
+
+     - name: Unpack installers (placeholder)
+       ansible.windows.win_unzip:
+         src: C:\\install\\installer.zip
+         dest: C:\\install
+
+     - name: Run Citrix installer (placeholder)
+       ansible.windows.win_shell: |
+         # Replace with actual unattended install commands from Citrix
+         Write-Output "Run vendor installer here"

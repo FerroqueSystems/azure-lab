@@ -1,3 +1,13 @@
+/.terraform
+*.tfstate
+*.tfstate.*
+.packer
+packer_cache
+*.pkr.hcl.hcl
+*.azcli
+*.log
+__pycache__/
+.vscode/
 # Local .terraform directories
 **/.terraform/*
 
